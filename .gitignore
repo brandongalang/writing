@@ -1,0 +1,10 @@
+# Raw exports hold private data. Commit only the files built from them.
+*.zip
+*.js
+*.xlsx
+raw/
+tweets*.csv
+account_analytics*.csv
+account_overview*.csv
+__pycache__/
+.DS_Store
