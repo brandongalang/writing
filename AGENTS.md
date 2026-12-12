@@ -41,7 +41,7 @@ Each file has the title, date and links in front matter, then the full LinkedIn 
 
 ## Update
 
-1. **X metrics:** export a CSV from Typefully or X analytics, then run `python3 scripts/x.py metrics FILE.csv`.
+1. **X metrics:** open `https://x.com/i/account_analytics/content?type=posts&from=YYYY-MM-DD&to=YYYY-MM-DD`, set the range to the past year ending today, and choose Download CSV. Then run `python3 scripts/x.py metrics FILE.csv`. X counts only activity inside the range, so a range that ends earlier gives totals that are too low. Typefully's CSV also works, but it has no follow counts.
 2. **New X posts and full text:** download an X data archive, then run `python3 scripts/x.py archive FILE.zip`.
 3. **New edition:** add `newsletters/YYYY-MM-DD-title.md` in the same format as the others, and a row at the top of `newsletters/index.csv`.
 
