@@ -85,46 +85,66 @@ def archive(path):
         tweets = [t["tweet"] for t in read_js(z, r"data/tweets(-part\d+)?\.js$")]
         notes = [n["noteTweet"] for n in read_js(z, r"data/note-tweet(-part\d+)?\.js$")]
         account = next(read_js(z, r"data/account\.js$"))["account"]
+        gone = {t["tweet"]["tweet_id"] for t in read_js(z, r"data/deleted-tweet-headers\.js$")}
+        titles = {a["article"]["id"]: a["article"]["title"] for a in read_js(z, r"data/article\.js$")}
     me, handle = account["accountId"], account["username"]
     squash = lambda s: re.sub(r"\W+", "", re.sub(r"https://t\.co/\w+", "", s))[:80]
     by_start = defaultdict(list)
     for n in notes:
         body = html.unescape(n["core"]["text"])
         by_start[squash(body)].append((n["createdAt"], body, n["core"].get("urls") or []))
+    by_id = {t["id_str"]: t for t in tweets}
+    for t in tweets:  # an edited post appears once per version; keep the last one
+        edit = (t.get("edit_info") or {}).get("edit") or {}
+        gone.update(i for i in (edit.get("editControlInitial") or {}).get("editTweetIds", []) if int(i) < int(t["id_str"]))
+
+    def own_thread(t):
+        """True for an original post, or a follow-up whose whole chain leads back to one."""
+        while t and (t.get("in_reply_to_user_id_str") or me) == me:
+            if not t.get("in_reply_to_status_id_str"):
+                return True
+            t = by_id.get(t["in_reply_to_status_id_str"])
+        return False
+
     added = completed = 0
     for t in tweets:
         pid, text = t["id_str"], html.unescape(t["full_text"])
-        if text.startswith(("RT @", "@")) or (t.get("in_reply_to_user_id_str") or me) != me:
+        if text.startswith(("RT @", "@")) or not own_thread(t) or (pid in gone and pid not in rows):
             continue
         if pid in rows and rows[pid]["text_complete"] == "true":
             continue
         created = datetime.strptime(t["created_at"], "%a %b %d %H:%M:%S %z %Y").astimezone(timezone.utc)
-        ents, quoted = t.get("entities") or {}, ""
+        ents, quoted, kind = t.get("entities") or {}, "", "post"
+        complete = not re.search(r"…\s*https://t\.co/\w+\s*$", text)
         urls = list(ents.get("urls") or [])
-        for at, body, links in by_start.get(squash(text), []):
-            if abs((datetime.fromisoformat(at.replace("Z", "+00:00")) - created).total_seconds()) < 300:
-                text = body
-                urls += [{"url": u.get("shortUrl"), "expanded_url": u.get("expandedUrl")} for u in links]
-                break
+        gap = lambda n: abs((datetime.fromisoformat(n[0].replace("Z", "+00:00")) - created).total_seconds())
+        near = min(by_start.get(squash(text), []), key=gap, default=None)
+        if near and gap(near) < 300:
+            text, complete = near[1], True
+            urls += [{"url": u.get("shortUrl"), "expanded_url": u.get("expandedUrl")} for u in near[2]]
         for u in urls:
             short, long = u.get("url"), u.get("expanded_url") or ""
             if not short:
                 continue
             if re.search(r"(x|twitter)\.com/\w+/status/\d+", long) and text.rstrip().endswith(short):
                 quoted, long = long, ""
+            art = re.search(r"/i/article/(\d+)", long)
+            if art and text.strip() == short:
+                long, kind = titles.get(art[1], long), "article"
             text = text.replace(short, long)
         for m in ents.get("media") or []:
             text = text.replace(m["url"], "")
         text = text.strip()
         if pid in rows:
-            rows[pid].update(text=text, text_complete="true")
-            completed += 1
+            if complete:
+                rows[pid].update(text=text, text_complete="true")
+                completed += 1
         else:
             reply = bool(t.get("in_reply_to_status_id_str"))
             rows[pid] = {**dict.fromkeys(COLS, ""),
                 "id": pid, "created_at": created.strftime("%Y-%m-%dT%H:%M:%SZ"),
-                "kind": ("promo" if PROMO.search(text) else "thread") if reply else "post",
-                "url": f"https://x.com/{handle}/status/{pid}", "text": text, "text_complete": "true",
+                "kind": ("promo" if PROMO.search(text) else "thread") if reply else kind,
+                "url": f"https://x.com/{handle}/status/{pid}", "text": text, "text_complete": str(complete).lower(),
                 "quoted_url": quoted, "has_media": str(bool(ents.get("media"))).lower(),
                 "likes": num(t.get("favorite_count")), "reposts": num(t.get("retweet_count")),
                 "metrics_as_of": datetime.fromtimestamp(os.path.getmtime(path)).strftime("%Y-%m-%d")}

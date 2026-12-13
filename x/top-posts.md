@@ -176,10 +176,8 @@ This is actually a very nuanced point and it's true. I say this as someone who u
 
 You can have a $5000 camera, but my photographer buddy with his iPhone is gonna outshoot you anyway
 
-Similarly, anyone can code now, ...
+Similarly, anyone can code now, but I'd still trust a genuine engineer or product builder with 5.6 Luna vs a total amateur with Fable 5
 ```
-
-Text is cut short. The full post is at the link.
 
 ### 2026-11-10 · 114,240 impressions · 850 likes · 956 bookmarks · 36 new follows
 
@@ -280,10 +278,14 @@ https://x.com/brandongalang/status/2105869272538906675
 ```text
 if you're a junior developer, I have a hard time seeing how this could be the right choice versus embracing the bitter lesson and the exponential to the bitter end
 
-do you think you'll hand write better code than Fable 6? What about Fable 7? do you think you're better than Opus ...
+do you think you'll hand write better code than Fable 6? What about Fable 7? do you think you're better than Opus 5.5?
+
+better yet, even if you can, is it even net beneficial that you can right now given where this is all going?
+
+imo, ruthlessly cut that out and learn to drive at the highest abstraction level you can manage while still being able to validate your work
 ```
 
-Text is cut short. The full post is at the link. Quotes https://x.com/antirez/status/2105569301944238403
+Quotes https://x.com/antirez/status/2105569301944238403
 
 ### 2026-10-06 · 47,388 impressions · 708 likes · 711 bookmarks · 43 new follows
 
@@ -292,10 +294,12 @@ https://x.com/brandongalang/status/2107612087157473379
 ```text
 if you have a non-traditional background, this is exactly why applied AI should be very, very interesting to you. applied AI, as it exists today, has literally only been around for like 12 months.
 
-there are VERY few people that have a head start on you and the field continues to ...
+there are VERY few people that have a head start on you and the field continues to evolve. 
+
+it is very realistic to find yourself a little niche that you can really own in just a few months time.
 ```
 
-Text is cut short. The full post is at the link. Quotes https://x.com/waronweakness/status/2107546699438682230
+Quotes https://x.com/waronweakness/status/2107546699438682230
 
 ### 2026-12-06 · 45,203 impressions · 312 likes · 146 bookmarks · 3 new follows
 
@@ -304,10 +308,14 @@ https://x.com/brandongalang/status/2129665178522333391
 ```text
 i know so many undiagnosed ADHD people (myself included) that were in hardcore denial completely change their tune the moment they finally tried medication
 
-it's like people have a complete aversion to acknowledging  that people's brains work differently and have various ...
+it's like people have a complete aversion to acknowledging  that people's brains work differently and have various advantages and disadvantages and it's not just willpower and exercise
+
+you would never shame somebody with a shattered leg for walking differently or somebody with diabetes needing insulin. yet, so many people do exactly this when it comes to treating mental health with medication and therapy
+
+it gets so tiring.
 ```
 
-Text is cut short. The full post is at the link. Quotes https://x.com/LLMJunky/status/2129656876308869215
+Quotes https://x.com/LLMJunky/status/2129656876308869215
 
 ### 2026-12-10 · 39,313 impressions · 74 likes · 7 bookmarks
 
@@ -316,10 +324,12 @@ https://x.com/brandongalang/status/2131100183417262298
 ```text
 this is a matter of perspective and relative comparison. compared to a king 1000 years ago, the average person doesn't lord over a kingdom in a castle
 
-but they also have a supercomputer in their pocket, access to superintelligence in their pocket, infinite entertainment at a ...
+but they also have a supercomputer in their pocket, access to superintelligence in their pocket, infinite entertainment at a moments notice, power, hot shower, instant access to food, a car, modern medicine, etc, things unimaginable to the king
+
+some may prefer dominating the status game but I would choose living in today's world 10/10 times
 ```
 
-Text is cut short. The full post is at the link. Quotes https://x.com/JonathanGuito/status/2130721843002884552
+Quotes https://x.com/JonathanGuito/status/2130721843002884552
 
 ### 2026-10-28 · 34,784 impressions · 657 likes · 499 bookmarks · 11 new follows
 
@@ -330,10 +340,14 @@ if you identify as a "non-technical" who still feels nervous about showing their
 
 "Hunger" and the will to simply make change happen is what differentiates builders and operators now.
 
-The models can more than ...
+The models can more than handle code.
+
+What matters is this:
+
+Can you be the one to see what needs to happen and figure out what levers must be pulled so that your vision can become reality?
 ```
 
-Text is cut short. The full post is at the link. Quotes https://x.com/felixrieseberg/status/2115200995546566910
+Quotes https://x.com/felixrieseberg/status/2115200995546566910
 
 ### 2026-07-11 · 34,236 impressions · 285 likes · 104 bookmarks · 23 new follows
 
@@ -432,10 +446,14 @@ https://x.com/brandongalang/status/2127471364206698663
 ```text
 if you have a nonlinear background and are trying to move into applied AI, this is great advice. it's advice I put into action getting into Vercel and then most recently Anthropic
 
-for months, I was ONLY getting hits for applied AI roles at startups. more  traditional roles at ...
+for months, I was ONLY getting hits for applied AI roles at startups. more  traditional roles at larger companies  wouldn't even look at me
+
+work backwards from the person/persona you're trying to convey and ruthlessly optimize to present that version of yourself
+
+it's better to be unappealing to many to be the perfect fit for some
 ```
 
-Text is cut short. The full post is at the link. Quotes https://x.com/riklomas/status/2127416555428348015
+Quotes https://x.com/riklomas/status/2127416555428348015
 
 ### 2026-11-01 · 28,447 impressions · 213 likes · 471 bookmarks · 5 new follows
 
@@ -466,10 +484,12 @@ this is the advantage of working at a company that owns its own inference
 
 this type of workflow is extremely token inefficient. infeasible for most companies to justify that don't run inference at cost
 
-getting to run this in the most ergonomic personal agent setups is a huge ...
+getting to run this in the most ergonomic personal agent setups is a huge advantage. you can technically home roll your own setup and use OSS models for mostly sufficient performance
+
+but the gap in practicality is huge
 ```
 
-Text is cut short. The full post is at the link. Quotes https://x.com/0xCodila/status/2096255862629143034
+Quotes https://x.com/0xCodila/status/2096255862629143034
 
 ### 2026-09-08 · 24,611 impressions · 134 likes · 86 bookmarks · 1 new follows
 
@@ -582,10 +602,12 @@ this actually reflects some of my intuitive practices that i've developed over t
 
 i often get back into work by starting a new session and asking it to use sub-agents to retrieve the necessary context from prior sessions.
 
-i hadn't really thought of it as bitter ...
+i hadn't really thought of it as bitter pilled context management. that's what it is though.
+
+if you primarily run your sessions locally, give this method a try.
 ```
 
-Text is cut short. The full post is at the link. Quotes https://x.com/Alezander9/status/2115842962521509968
+Quotes https://x.com/Alezander9/status/2115842962521509968
 
 ### 2026-11-01 · 20,775 impressions · 317 likes · 415 bookmarks · 4 new follows
 
@@ -596,10 +618,16 @@ if you're looking to pivot your career, this is great advice.
 
 when I first started making plans to move into applied AI, it started from the realization that generalized agents were a universal interface for everything but the tech wasn't ready yet.
 
-agents BARELY worked. we had ...
+agents BARELY worked. we had claude sonnet 3.5 and chatgpt o1 and the idea of tokenmaxxing was absurd. the world was still mostly copy + pasting code from chat windows.
+
+it took me maybe 6 months to realize i had built up specific knowledge that made me valuable on the market.
+
+agents are common place now, but applying AI within real operations is still very difficult and not done well in most places.
+
+there may be other horizons though that you could begin digging into that may place you at an advantage when the broader landscape catches up to your insight.
 ```
 
-Text is cut short. The full post is at the link. Quotes https://x.com/chengyenhsieh/status/2116981082918932710
+Quotes https://x.com/chengyenhsieh/status/2116981082918932710
 
 ### 2026-11-25 · 19,336 impressions · 274 likes · 223 bookmarks · 14 new follows
 
@@ -708,10 +736,12 @@ here is more great interview advice
 
 if you are job searching and struggling to close the interviews you get, this can be the thing that takes you from a "good candidate but no spark" to "the obvious pick"
 
-you don't even need to be "correct" in the thing you build. effort, care, ...
+you don't even need to be "correct" in the thing you build. effort, care, and just giving a shit goes a long way. as a hiring manager, you're making a bet on this person and you're trying to avoid downside risk as much as you're trying to win
+
+make it obvious to this person that you care, that you want the job, and that you're willing to put in work. that can be all you need to do for your "pre-work" to leave an impact on your interviewer
 ```
 
-Text is cut short. The full post is at the link. Quotes https://x.com/dabit3/status/2106366568586199353
+Quotes https://x.com/dabit3/status/2106366568586199353
 
 ### 2026-07-17 · 12,298 impressions · 169 likes · 336 bookmarks · 31 new follows
 
@@ -806,10 +836,10 @@ https://x.com/brandongalang/status/2117693836587839931
 ```text
 btw if you liked my little animation, I made it using my friend @Jimosax's legible film skill! this was a pretty simple video, its excellent for far more complicated work. check his pinned post.
 
-if you're looking to get into agentic video editing, give him a follow! he's doing ...
+if you're looking to get into agentic video editing, give him a follow! he's doing some of the best work in that domain I've seen.
 ```
 
-Text is cut short. The full post is at the link. Quotes https://x.com/brandongalang/status/2117647771994075350
+Quotes https://x.com/brandongalang/status/2117647771994075350
 
 ### 2026-11-10 · 5,753 impressions · 101 likes · 115 bookmarks · 42 new follows
 
